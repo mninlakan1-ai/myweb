@@ -1,8 +1,8 @@
 import React from "react";
 import Header from "./component/Header";
 import Footer from "./component/Footer";
-// import foods from "./data/foods.js";
-// import Card from "./component/Card";
+import games from "./data/games.js";
+import Card from "./component/Card";
 
 function App() {
   return (
@@ -10,15 +10,15 @@ function App() {
       <div className="min-h-screen flex flex-col">
         <Header />
         <main className="mt-auto">
-          <section className="flex flex-col justify-center bg-gradient-to-r from-gray-900 to-gray-300 text-white min-h-full py-37">
+          <section className="flex flex-col justify-center bg-gradient-to-r from-blue-600 to-purple-400 text-white min-h-full py-37">
             <div className="container mx-auto px-4 text-center py-20">
               <h1 className="text-4xl font-bold mb-4">
-                Welcome to Khing Restaurant Website
+                Welcome to Games Center Website
               </h1>
               <p className="text-2xl mb-8">
-                Let's we recommend the best thai foods to you
+                Let's view 20 games in Games Center Website
               </p>
-              <button className="bg-white text-black py-3 px-8 rounded-full font-semibold hover:bg-black transition hover:text-white">
+              <button className="bg-white text-black py-3 px-8 rounded-full font-semibold hover:bg-purple-600 transition hover:text-white">
                 Views
               </button>
             </div>
@@ -28,22 +28,22 @@ function App() {
             <div className="container mx-auto px-4">
               <div className="text-center mb-12">
                 <h2 className="text-4xl font-bold mb-4 text-gray-800">
-                  Welcome to Khing Restaurant
+                  Welcome to Games Center Website
                   <p className="text-gray-600 text-lg mt-2">
-                    The Best Foods in Thailand let's try ! !
-                  </p>
+                    20 Games by Mint
+                  </p> 
                 </h2>
               </div>
 
-              {/* <div className='flex flex-wrap justify-center gap-14'>
-                {foods.map((f) => (
+              <div className='flex flex-wrap justify-center gap-14'>
+                {games.map((g) => (
                   <Card 
-                  key={f.id}
-                  image={f.image}
-                  name={f.name}
+                  key={g.id}
+                  image={g.image}
+                  name={g.name}
                   />
                 ))}
-              </div> */}
+              </div>
             </div>
           </section>
         </main>
